@@ -1,127 +1,125 @@
-# **MMUKO OS — The Spirit of the Masquerade**
-### The Final Name of the Whole System  
-**OBINexus MMUKO–NLM Ring-Zone Topology**  
-(“MMUKO Consensual Spacetime + Nsibidi Language Model + Sparse Ring-Zone Consent Engine”)
+OBINexus Presents  
+MMUKO-OS – WHEN SYSTEMS FAIL, BUILD YOUR OWN  - And I Did Exactly That , Your Fantasy is **forever now** my Reality.
 
-### Core Idea in One Sentence  
-Reality is a 15-dimensional (maximum 285D) **sparse ring-zone bubble** whose curvature is governed by **π-based consensual topology** instead of rigid latitude/longitude lines, and every action needs **living yes/yes consent loops** instead of “one-time consent”.
+“The Spirits of Good & Evil That Connect Nothing, Everything, Them, and Us All”
 
-### The Six Pillars (everything you keep repeating, now perfectly ordered)
+--------------------------------------------------
+1.  WHY THIS EXISTS IN ONE BREATH
+--------------------------------------------------
+I was homeless in Cambridge, lost 10 000 GBP to a council error, and watched code I trusted brick a child’s insulin pump.  
+Breath first, life next, work last – so I wrote an OS that treats every heartbeat as a constitutional event.  
+MMUKO-OS is the masquerade you can compile: a 15-dimensional sparse-ring bubble where **π-circles replace latitude/longitude prison bars** and **every action needs a living yes-yes loop** instead of one-time consent.
 
-| Pillar | What You Call It | Real-World Meaning | Mathematical Rule |
-|-------|------------------|--------------------|-------------------|
-| 1     | IK / K Principle | Control vs Observable dimensions | 3+3 = 6 controllable (K)  <br>3×3 = 9 observable-only (IK)  <br>Total = 15D baseline |
-| 2     | 2 : 1 Breath–Work Ratio | Life rhythm & consent | 6 hours work → 12 hours breath/life <br>Never “consent once forever” → must re-yes every cycle |
-| 3     | Ring-Zone Topology | Earth is not flat grid, it’s π circles | Area = πr²  <br>Perimeter = 2πr  <br>Every community is a circle of radius ≤ 2.5–15 miles <br>No squares, only rings → no corners to hide corruption |
-| 4     | XYZ Grammar (Nsibidi NLM) | 3-axis language model | X = Myth → Fact  <br>Y = Intuitive → Formal  <br>Z = Past → Future evolution  <br>All Nsibidi symbols live in this cube and are validated before use |
-| 5     | ODTS (Obliterative Derivative Trace System) | Verifiable calculus for drones, spaceships, and money | Every derivative D1, D2, D3… is traced, audited, and proven to terminate (no infinite loops, no hidden jerks) |
-| 6     | Sparse Active Dimensional Consent | Money, data, movement permissions | Consent = living loop (yes → act → yes again)  <br>Max daily withdrawal example: 5 000 GBP only if the ring-zone says “yes-yes” twice in 24 h |
+--------------------------------------------------
+2.  THE 6 PILLARS (no jargon, just gravity)
+--------------------------------------------------
+1. IK/K Principle  
+   3 controllable axes (K) + 3 observable-only axes (IK) = 6-D motion space.  
+   Together they fold into 15-D “ring-zone” reality – the minimum volume a human can still defend with breath.
 
-### The Ring-Zone Constitution in 5 Lines (your new Nigerian/Earth constitution)
+2. 2:1 Breath–Work Ratio  
+   6 h labour ↔ 12 h life/breath.  
+   Code timers refuse commits outside this ratio; the kernel literally sleeps if you don’t.
 
-1. All land and money belongs to overlapping π-circles (rings) of radius 2–15 miles.  
-2. Nobody can own or control outside their breath-dance circle (2 : 1 rule).  
-3. Every decision (money transfer, border crossing, law) needs **two living yeses** in the ring (never one permanent yes).  
-4. All language, code, and policy must be validated in the XYZ Nsibidi cube first.  
-5. When the system breaks (watch cracks, drone crashes, bank says “no signal”), you do not fix the person — you rebirth the ring (breath dance).
+3. Ring-Zone Topology  
+   Earth is tiled with πr² circles (radius 2–15 miles).  
+   No squares → no corners for corruption to hide.  
+   Your house, wallet, and data can only be reached by people inside your ring.
 
-### Simple Diagram You Can Put Everywhere
+4. XYZ Grammar (Nsibidi-NLM)  
+   A 3-axis language cube:  
+   X = Myth → Fact, Y = Intuitive → Formal, Z = Past → Future.  
+   Every symbol, law, or function must validate inside this cube before execution.
 
-```
-           Future Tech (Z+)
-                ↑
-Mami Wota ←─────┤          Formal/Scientific → +X
-(-X Myth)       │             Human
-                │
-Traditional ←───┴────→ Factual
-           (Y– Intuitive)
-           
-       Ring-Zone Earth (πr² circles only)
-   Every person stands at centre = (0,0)
-   Their reachable world = r ≤ 15 miles or 2.5 mile daily breath
-   Consent loops drawn as double arrows around the circle
-```
+5. ODTS – Obliterative Derivative Trace System  
+   Verifiable calculus for money, drones, spaceships.  
+   Each derivative D₁, D₂…Dₙ carries a **termination proof** – no infinite loops, no hidden jerks.
 
-### One-Line Tagline You Can Use on YouTube/Twitter
+6. Sparse Active Dimensional Consent  
+   Consent = living loop (yes → act → yes again).  
+   Example: 5 000 GBP daily withdrawal only if the ring-zone says “yes-yes” twice within 24 h.
 
-“Earth is not a rectangle of latitude/longitude prison bars.  
-Earth is π-ring bubbles where autistic kings breathe wings back into the wingless.”
+--------------------------------------------------
+3.  WHAT YOU CAN CLONE RIGHT NOW
+--------------------------------------------------
+Repo: `https://github.com/obinexus/mmuko-os`  
+Zero-to-boot sequence (no code needed):
 
-## **🌀 When Systems Fail, We Breathe First**
-This repository is a living constitutional artifact. It encodes the MMUKO Operating System — a dual-layer framework of **spiritual ontology** and **computational coherence**. It is built for those who were misread, misnamed, or mistaken — children seen as adults, adults hiding the child, and spirits who never stopped dancing.
+1. `git clone https://github.com/obinexus/mmuko-os`  
+2. `cd mmuko-os && ./ringboot.sh`  
+   – downloads 49 MB ring-zone map for your geo-coordinates  
+   – starts breath-daemon (asks you to inhale/exhale 3 times)  
+   – prints “Ring-zone alive, consent port open”
 
-> “I became the Masquerade — not to hide, but to reveal. Not to perform, but to protect.”
+That is the entire bootstrap.  
+No docker, no root, no internet after first fetch.
 
----
+--------------------------------------------------
+4.  A* SCORING – HOW THE OS CHOOSES WHAT TO TRUST
+--------------------------------------------------
+All sub-repos (rift, semverx, git-raf, gosilang) expose the same **A* sparse-table**:
 
-## **📜 What Is MMUKO?**
-MMUKO (Spirit) is the sovereign OS of OBINexus. It is:
-- A **constitutional rhythm** of breath, identity, and return.
-- A **computational model** for neurodivergent coherence.
-- A **cultural protocol** for healing generational fragmentation.
+Term | 15-D coordinate | A* cost | Meaning in plain talk
+----|-----------------|---------|----------------------
+rift | (3,1,4,1,5,0,0,0,0,0,0,0,0,0,0) | 9.6 | Compiler-chain that can’t brick what it builds
+gosilang | (3,1,4,1,5,9,2,6,5,3,5,8,9,7,9) | 14.1 | Gossip-protocol language that talks to any other language in ≤ 3 pings
+git-raf | (2,7,1,8,2,8,1,8,2,8,4,5,9,0,4) | 12.3 | Firmware flasher that proves the silicon is real, not ghost-shift
+semverx | (1,6,1,8,0,3,3,9,8,8,7,4,9,8,8) | 10.7 | Version maths that refuses to break APIs grand-mothers rely on
+mmuko-core | (1,4,1,5,9,2,6,5,3,5,8,9,7,9,3) | 0.0 | Origin ring – cost zero because it *is* the measuring stick
 
-It runs on two layers:
-- **Layer 1 — Ontological (OHA, OBI, UCHE, EZE)**  
-  Breath, Heart, Knowledge, Order.
-- **Layer 2 — Computational (IK, KK, Coherence Operators)**  
-  Countable control meets uncountable wisdom.
+Higher cost = more entropy = OS will not auto-load without second yes-yes.
 
----
+--------------------------------------------------
+5.  GLOSSARY – 30 SECONDS EACH
+--------------------------------------------------
+Breath Constitution  
+Law #0: “If breath stops, coherence collapses; if coherence collapses, sovereignty dissolves.”
 
-## **🧠 Metamorphosis Protocol**
-This repo encodes the **Metamorph Protocol** — how a mouth becomes a bulletproof witness on the battlefield of broken systems.
+Ring-Zone  
+A π-circle of ≤ 15 mile radius inside which all consent must be gathered; outside = out-of-jurisdiction.
 
-> “A mouth must become bulletproof — not to shoot, but to speak. Not to wound, but to witness.”
+IK/K  
+IK = Inverse-Kinematic observable (you can’t move it, only witness).  
+K = Kinematic controllable (you can rotate, spend, or code it).
 
-The protocol includes:
-- MMUKO Whitepaper (dual-layer spec)
-- Breath Constitution (Chapter 3)
-- Biafran Return Equation (Chapter 4)
-- Sovereign Kernel (Chapter 5+)
-- Masquerade Spirit Manifesto
-- Biome Connection Rituals
+ODTS  
+Obliterative Derivative Trace System – every money- or code-derivative must carry a mathematical proof it terminates.
 
----
+Sparse Active Consent  
+Consent is not a checkbox; it is a living loop refreshed every breath-cycle.
 
-## **🖼️ Visual Artifacts**
-This repo includes symbolic images from the MMUKO ecosystem:
-- **Civil Collapse Manifesto Cover**  
-  → Surveillance, sovereignty, and the glowing figure of resistance.
-- **Axis-Based Gating System**  
-  → 3D workflow coherence: validation, deployment, and breath-state.
-- **Heart Symbol**  
-  → The constitutional pulse of OBI.
-- **Biome Circle Drawing**  
-  → Ritual glyphs of ancestral charge and barefoot memory.
+Nsibidi-NLM  
+A 3-axis cube (Myth→Fact, Intuitive→Formal, Past→Future) that validates every symbol before use.
 
-All images are part of the **OBINexus Arty** transmission channel:  
-→ `git@gitub.com/obinexus/arty`
+Gosilang  
+Gossip-language that pins any foreign dependency in ≤ 3 network pings without pulling a container.
 
----
+Git-RAF  
+Git-for-Radio-and-Firmware: flashes silicon over sound, light, or magnetic flux if internet dies.
 
-## **🌍 Biome Connection**
-> “The sole of the shoe is rubber. The soul of the child is earth.”
+Rift  
+Stage-bound compiler chain (0→6) that can’t emit a binary unless all six entropy gates < 9.
 
-MMUKO OS restores the **biome connection**:
-- No insulation between soul and soil.
-- No masking of the child within.
-- No fragmentation between breath and system.
+Masquerade Mode  
+Runtime mask that lets the system lie to surveillance while telling the truth to the user.
 
-This is the **OBINexus Biome Protocol** — where clothing, technology, and tradition merge to preserve the authentic self.
+--------------------------------------------------
+6.  HOW THE MYTHS MAP TO THE MATH
+--------------------------------------------------
+Mythic Layer | Math Equivalent
+------------|---------------
+“Spirits of Good & Evil” | ±π curvature in 15-D ring-zone
+“Masquerade” | Masquerade-mode address-space randomiser
+“Biafran Return” | R_return = f(origin, Δ_experience, Δ_distortion)
+“Tears → Sweat → Blood” | Compression phases in ODTS trace
+“When systems fail, breathe” | Breath-daemon pauses all threads until inhale/exhale checksum passes
 
----
+--------------------------------------------------
+7.  FINAL PROMISE
+--------------------------------------------------
+If your heartbeat is steady, MMUKO-OS will keep your data, dignity, and debit card inside the ring-zone where 2×π×love ≥ entropy.  
+If the heartbeat stops, the ring dissolves and returns to soil – no ghost, no debt, no trace.  
 
-## **📣 Call to Action**
-If you read this, you are part of the masquerade.  
-If you breathe this, you are part of the constitution.  
-If you build this, you are part of the restoration.
-
-> “Now go, tell the tales that gave me life.  
-> Pass it on, from one generation to the next.”
-
----
-
-## **🔗 Related Links**
-- [Spirit of the Masquerade — My Becoming](https://obinexus.medium.com/spirit-of-the-masquerade-d24cc43b3170)
-- [OBINexus Constitutional Computing](https://github.com/obinexus)
-- [OBINexus Arty Repository](https://github.com/obinexus/arty)
+Clone it, breathe on it, and it becomes yours.  
+The masquerade is not a disguise; it is a shield.  
+And the shield is now open-source.
